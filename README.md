@@ -1,21 +1,48 @@
-# NASA Image Search
+# NasaImageLibrary
 
-![React.js](https://img.shields.io/badge/React.js-61DAFB?logo=react&logoColor=white&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white&style=for-the-badge)
+A search app for NASA's image archive with a carousel viewer.
 
-## About
+## Overview
 
-**NASA Image Search** is a web application that allows users to search for images from NASA's vast media archive using the **NASA Images API**. Users can input a **search phrase** and a **date range (1920–2025)** to retrieve matching images displayed in an interactive carousel.
+NasaImageLibrary searches the NASA Images API by keyword and a date range from 1920 to 2025 and shows the matching images in a carousel, with a title, description and creation date for each.
 
 ## Features
 
-- **Search NASA's Image Database**: Enter keywords and a date range to fetch media from NASA’s archive  
-- **Carousel Navigation**: Browse through image results using left and right navigation buttons  
-- **Detailed Image View**: View image title, description, and creation date for each result  
-- **Error Handling**: Displays clear messages for invalid input and failed API requests
+- Keyword and date range search of NASA's image archive
+- Carousel navigation with left and right buttons
+- Detail view with title, description and creation date
+- Clear messages for invalid input and failed requests
 
-## Technology Stack
+## Tech Stack
 
-- **Frontend**: React.js, TypeScript (if applicable), React Router, CSS  
-- **API**: NASA Images API (used for image metadata retrieval)
+- **Language:** TypeScript
+- **Framework:** React, React Router
+- **Tools:** Vite, Axios, NASA Images API, CSS
+
+## Architecture
+
+A Vite single-page app. `LandingPage` collects the search, `DisplayPage` fetches results and renders the carousel, and `GalleryCard` shows each image.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/NasaImageLibrary.git
+cd NasaImageLibrary
+npm install
+```
+
+### Usage
+
+```sh
+npm run dev
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
